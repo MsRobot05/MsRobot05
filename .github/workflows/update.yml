@@ -1,0 +1,19 @@
+
+name: Refresh Profile
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check profile
+        run: |
+          echo "MSROBOT05 profile refresh triggered"
+          echo "Animated SVGs play automatically."
