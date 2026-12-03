@@ -1,0 +1,25 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+  <defs>
+    <linearGradient id="line">
+      <stop stop-color="#A855F7"/>
+      <stop offset=".5" stop-color="#00F7FF"/>
+      <stop offset="1" stop-color="#A3FF12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="150" rx="15" fill="#090B12"/>
+
+  <path d="M0 75 Q250 0 500 75 T1000 75" fill="none"
+        stroke="url(#line)" stroke-width="3">
+    <animate attributeName="d"
+      values="M0 75 Q250 0 500 75 T1000 75;M0 75 Q250 150 500 75 T1000 75;M0 75 Q250 0 500 75 T1000 75"
+      dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <text x="500" y="115" text-anchor="middle"
+        font-family="monospace" font-size="22" fill="#C084FC">
+    NEVER STOP BUILDING.
+    <animate attributeName="opacity" values="1;.5;1" dur="2s" repeatCount="indefinite"/>
+  </text>
+</svg>
